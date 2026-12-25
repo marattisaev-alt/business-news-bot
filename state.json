@@ -1,11 +1,11 @@
 {
-  "last_run_utc": "2026-12-25T14:58:51.045367+00:00",
+  "last_run_utc": "2026-12-25T20:27:32.507048+00:00",
   "last_published": 1,
-  "total_seen_keys": 1824,
-  "daily_count_after_run": 3,
+  "total_seen_keys": 1825,
+  "daily_count_after_run": 4,
   "feeds_with_results": 6,
   "feeds_total": 6,
-  "items_collected": 191,
-  "candidates": 108,
+  "items_collected": 192,
+  "candidates": 111,
   "version": "11.0"
 }
